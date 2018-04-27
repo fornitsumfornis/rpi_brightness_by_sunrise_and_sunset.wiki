@@ -9,4 +9,4 @@ Assuming your username is "pi", you will have to make permission modifications i
 
      sudo chown root.pi /sys/class/backlight/rpi_backlight/brightness
 
-      sudo chmod 0664 /sys/class/backlight/rpi_backlight/brightness
+     sudo chmod 0664 /sys/class/backlight/rpi_backlight/brightness
